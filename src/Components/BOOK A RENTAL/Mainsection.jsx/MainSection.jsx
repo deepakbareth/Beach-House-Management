@@ -20,13 +20,13 @@ const MainSection = () => {
   };
 
   return (
-    <div className="w-full min-h-screen bg-white pt-24 md:pt-[120px] pb-20 px-6 sm:px-8 lg:px-12">
+    <div className="w-full min-h-screen bg-white pt-14 md:pt-[80px] pb-20 px-6 sm:px-8 lg:px-12">
       <div className="max-w-[1400px] mx-auto">
         
         {/* Header Section */}
         <div className="mb-12 flex flex-col items-center text-center gap-4">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-gray-900 tracking-tight">
-           Discover your next perfect coastal getaway.
+           All Properties
           </h1>
           <p className="text-gray-500 mt-3 text-lg md:text-xl font-light">
             

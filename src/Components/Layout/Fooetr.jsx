@@ -69,10 +69,19 @@ const Footer = () => {
         </div>
 
         {/* Bottom Section - Copyright (Removed third-party branding) */}
-        <div className="border-t border-gray-700 pt-8 flex items-center justify-center text-center">
+        <div className="border-t border-gray-700 pt-8 flex items-center justify-between text-center">
           <p className="text-gray-300 text-sm tracking-wide">
             Beach House Management LLC &copy; {currentYear}. All rights reserved.
           </p>
+          <a 
+  href="https://premiumbusinesswebsites.com/" 
+  target="_blank" 
+  rel="noopener noreferrer"
+  className="flex items-center gap-2 "
+>
+  <span>Powered by</span>
+  <span className="text-blue-400 font-bold tracking-wider">premiumbusinesswebsites</span>
+</a>
         </div>
 
 

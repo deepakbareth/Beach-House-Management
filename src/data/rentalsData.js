@@ -1,10 +1,10 @@
 // 1. Import all 39 images from your assets folder
-import b1 from '../assets/bookrentalImg/b1.png';
-import b2 from '../assets/bookrentalImg/b2.png';
-import b3 from '../assets/bookrentalImg/b3.png';
-import b4 from '../assets/bookrentalImg/b4.png';
-import b5 from '../assets/bookrentalImg/b5.png';
-import b6 from '../assets/bookrentalImg/b6.png';
+import b1 from '../assets/featuredPropImg/f1.png';
+import b2 from '../assets/featuredPropImg/f2.png';
+import b3 from '../assets/featuredPropImg/f3.png';
+import b4 from '../assets/featuredPropImg/f4.png';
+import b5 from '../assets/featuredPropImg/f5.png';
+import b6 from '../assets/featuredPropImg/f6.png';
 import b7 from '../assets/bookrentalImg/b7.png';
 import b8 from '../assets/bookrentalImg/b8.png';
 import b9 from '../assets/bookrentalImg/b9.png';
