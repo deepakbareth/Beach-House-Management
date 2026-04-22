@@ -9,21 +9,21 @@ const PopularDestinations = () => {
     {
       id: 1,
       country: 'Destination 1',
-      label: '............',
+      label: "",
       // INSTRUCTION: Replace with your actual beach image from assets
       imageUrl: 'https://images.unsplash.com/photo-1552074284-5e88ef1aef18?auto=format&fit=crop&w=1200&q=80', 
     },
     {
       id: 2,
       country: 'Destination 2',
-      label: '............',
+      label: '',
       // INSTRUCTION: Replace with your actual interior image from assets
       imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80',
     }
   ];
 
   return (
-    <section className="w-full py-20 md:py-28 bg-gray-50">
+    <section className="w-full py-20 md:py-15 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}

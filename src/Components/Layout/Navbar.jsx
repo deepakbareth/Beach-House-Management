@@ -23,12 +23,12 @@ const Navbar = () => {
       <div className="w-full bg-neutral-900/60 h-16 md:h-30 relative">
         <div className="max-w-7xl mx-auto h-full px-6 lg:px-8 flex items-center justify-end">
 
-          <div className="absolute left-4 lg:left-8 top-0 bg-white h-28 md:h-50 w-32 md:w-58 flex items-center justify-center z-10 border-b border-gray-100 shadow-sm hover:opacity-90 transition-opacity">
+          <div className="absolute left-4 lg:left-8 top-0 bg-white h-28 md:h-62 w-32 md:w-60 flex items-center justify-center z-10 border-b border-gray-100 shadow-sm hover:opacity-90 transition-opacity">
             <Link to="/beachhousemanagement/" className="w-full h-full flex items-center justify-center cursor-pointer">
               <img
                 src={logo}
                 alt="FiveStar Property"
-                className="w-full h-full object-contain"
+                className="w-full h-full object-cover"
               />
             </Link>
           </div>
@@ -44,7 +44,7 @@ const Navbar = () => {
                 <Link
                   key={link.name}
                   to={link.to}
-                  className={`relative text-white text-xs lg:text-[18px] font-semibold tracking-wide uppercase transition-colors hover:text-gray-300 py-1
+                  className={`relative text-white text-xs lg:text-[18px]  tracking-wide uppercase transition-colors hover:text-gray-300 py-1
                     /* Beautiful Animated Underline */
                     after:content-[''] after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:bg-white after:transition-all after:duration-300
                     ${isActive ? 'after:w-full' : 'after:w-0 hover:after:w-full'}

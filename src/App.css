@@ -1,3 +1,9 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  font-family: 'Oswald', sans-serif !important;
+}
 .counter {
   font-size: 16px;
   padding: 5px 10px;

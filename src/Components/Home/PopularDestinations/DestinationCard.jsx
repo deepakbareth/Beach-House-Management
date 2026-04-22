@@ -17,7 +17,7 @@ const DestinationCard = ({ country, label, imageUrl }) => {
 
       {/* Text Content Container */}
       <div className="absolute bottom-0 left-0 w-full p-8 md:p-10 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500 ease-out">
-        <h3 className="text-3xl md:text-4xl font-bold text-white tracking-wide mb-1">
+        <h3 className="text-3xl md:text-4xl text-center font-bold text-white tracking-wide mb-1">
           {country}
         </h3>
         <p className="text-sm md:text-base text-white/80 font-medium uppercase tracking-[0.2em]">
